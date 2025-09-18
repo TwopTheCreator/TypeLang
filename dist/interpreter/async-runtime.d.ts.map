@@ -1,0 +1,1 @@
+{"version":3,"file":"async-runtime.d.ts","sourceRoot":"","sources":["../../src/interpreter/async-runtime.ts"],"names":[],"mappings":"AAEA,qBAAa,YAAY;IACvB,OAAO,CAAC,EAAE,CAAqB;IAC/B,OAAO,CAAC,UAAU,CAAmE;IACrF,OAAO,CAAC,YAAY,CAAS;;IAShB,QAAQ,CAAC,MAAM,GAAE,MAAW,GAAG,OAAO,CAAC,MAAM,CAAC;YAO7C,YAAY;IAsBnB,KAAK,IAAI,IAAI;CAGrB;AAGD,eAAO,MAAM,YAAY,cAAqB,CAAC"}

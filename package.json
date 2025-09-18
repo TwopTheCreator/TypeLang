@@ -1,0 +1,31 @@
+{
+  "name": "typelang",
+  "version": "1.0.0",
+  "description": "A programming language implementation built with TypeScript",
+  "main": "dist/index.js",
+  "bin": {
+    "typelang": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "start": "node dist/cli.js",
+    "test": "ts-node src/test-runner.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "programming-language",
+    "typescript",
+    "interpreter",
+    "compiler"
+  ],
+  "author": "TypeLang Developer",
+  "license": "MIT",
+  "dependencies": {
+    "@types/node": "^20.10.5",
+    "@types/readline-sync": "^1.4.8",
+    "readline-sync": "^1.4.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
